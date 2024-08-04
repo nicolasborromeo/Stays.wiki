@@ -31,6 +31,12 @@ Join us on this journey as we make Stays the ultimate platform for unique stays 
 2. **Explore**: Browse through available stays and read reviews.
 3. **Host**: List your property and manage your listings.
 
+# Frontend Tech
+JS, React, Redux, HTML, CSS.
+
+# Backend Tech
+SQLite, Sequelize, Express, PostgreSQL
+
 
 ## Landing Page
 
