@@ -2,13 +2,13 @@
 Stays uses the following api routes, each route should be proceeded with '/api'
 
 # Users
-* /users/ 'post' creates a new user
-* /users/ 'get' returns all users
+`* /users/ `'POST' creates a new user
+`* /users/ `'GET' returns all users
 
 # Session
-* /session/ 'post' logins with credentials and password
-* /session/ 'delete' logs out the user
-* /session/ 'get' restores session user
+* /session/ 'POST' logins with credentials and password
+* /session/ 'DELETE' logs out the user
+* /session/ 'GET' restores session user
 
 # Spots
 * /spots/ 'GET' gets all Spots
