@@ -5,6 +5,7 @@ https://dashboard.render.com/web/srv-cpdp02lds78s73em6u5g
 https://github.com/nicolasborromeo/BookBnb-FullStack/wiki/README.md
 
 # MVP Features
+https://github.com/nicolasborromeo/BookBnb-FullStack/wiki/MVP-Features
 
 # User Stories
 https://github.com/nicolasborromeo/BookBnb-FullStack/wiki/User-Stories
