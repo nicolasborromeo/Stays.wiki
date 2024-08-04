@@ -23,19 +23,6 @@ In upcoming updates, we plan to introduce several new features:
 - **Host Dashboard**: Advanced tools for hosts to manage bookings, earnings, and guest interactions.
 - **Bookings**: Find and book the perfect stay for your next trip.
 
-## About Stays
-
-Welcome to **Stays**, the best and only platform for finding and hosting unique stays! On this site, you'll be able to log in to your own account and start managing your stays or booking your next adventure.
-
-### As a Host
-- **List your stays**: Create a new stay by clicking the "List new stay" button. Provide all the necessary details, including images, description, and amenities.
-- **Manage your listings**: Update your stay details at any time to ensure potential guests have the most accurate information.
-
-### As a Guest
-- **Browse and book**: Explore a variety of stays and book the one that suits you best. Our booking process is quick and easy, ensuring a smooth experience.
-- **Leave reviews**: After your stay, share your experience by posting a review. Your feedback helps other guests make informed decisions.
-
-
 Join us on this journey as we make Stays the ultimate platform for unique stays and unforgettable experiences.
 
 ## Getting Started
@@ -63,4 +50,4 @@ Join us on this journey as we make Stays the ultimate platform for unique stays 
 
 ## Manage Spots
 
-![stays-managelistings](https://res.cloudinary.com/dklsvbe1v/image/upload/v1722812297/Stays-createspot_s0okvz.png)
+![stays-managelistings](https://res.cloudinary.com/dklsvbe1v/image/upload/v1722811847/Stays-managelistings_oljihf.png)
