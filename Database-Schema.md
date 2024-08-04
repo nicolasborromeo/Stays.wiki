@@ -1,0 +1,1 @@
+![Stays-DatabaseSchema](https://res.cloudinary.com/dklsvbe1v/image/upload/v1722813692/Stays-database-schema_vpaovc.png)
