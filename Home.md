@@ -5,7 +5,7 @@ https://dashboard.render.com/web/srv-cpdp02lds78s73em6u5g
 https://github.com/nicolasborromeo/BookBnb-FullStack/wiki/README.md
 
 # User Stories
-https://github.com/YinYang117/Hero-Builder/wiki/User-Stories
+https://github.com/nicolasborromeo/BookBnb-FullStack/wiki/User-Stories
 
 # WireFrames
 https://github.com/YinYang117/Hero-Builder/wiki/Wireframes
