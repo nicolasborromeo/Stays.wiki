@@ -2,8 +2,8 @@
 Stays uses the following api routes, each route should be proceeded with '/api'
 
 # Users
-`* /users/ `'POST' creates a new user
-`* /users/ `'GET' returns all users
+* `/users/` 'POST' creates a new user
+* `/users/` 'GET' returns all users
 
 # Session
 * /session/ 'POST' logins with credentials and password
